@@ -1,0 +1,62 @@
+name: ecommerce_app
+description: "A new Flutter project."
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.9.2 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  firebase_core: ^4.2.0
+  flutter_native_splash: ^2.4.0 
+  firebase_auth: ^6.1.1
+  cloud_firestore: ^6.0.3
+  provider: ^6.1.5+1
+  intl: ^0.20.2
+  google_fonts: ^6.3.2
+  logger: ^2.6.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  
+  # Package to change the launcher icon
+  flutter_launcher_icons: ^0.13.1
+
+# Configuration for the LAUNCHER ICON (App Icon)
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/splash_logo.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/images/splash_logo.png"
+
+# Configuration for the SPLASH SCREEN
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: assets/images/splash_logo.png 
+
+  android_12:
+    color: "#FFFFFF"
+    image: assets/images/splash_logo.png
+  
+  web: true
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/splash_logo.png
+    - assets/images/app_logo.png
+
+  fonts:
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto-VariableFont_wdth,wght.ttf

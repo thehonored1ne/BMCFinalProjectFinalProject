@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "649426671793",
+    "project_id": "areglo-ecommerce-app",
+    "storage_bucket": "areglo-ecommerce-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:649426671793:android:d3022bccffd281c132ea90",
+        "android_client_info": {
+          "package_name": "com.example.ecommerce_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6X-TI_EAOf1RijI_9Zdvt5Nx0-fjd-DU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
